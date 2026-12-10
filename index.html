@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trần Thảo Vân · Portfolio</title>
+<meta name="description" content="Portfolio của Trần Thảo Vân, Content & Communication, Cần Thơ.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231846d6' d='M12 0C12.9 7.6 16.4 11.1 24 12C16.4 12.9 12.9 16.4 12 24C11.1 16.4 7.6 12.9 0 12C7.6 11.1 11.1 7.6 12 0Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3f0e6;
+  --paper-2:#ece7d8;
+  --ink:#16203d;
+  --muted:#4d5878;
+  --blue:#1846d6;
+  --blue-deep:#0b2c8f;
+  --blue-mid:#2f6fe0;
+  --blue-soft:#7fb8f5;
+  --blue-pale:#e3edff;
+  --pink:#d977c4;
+  --card:#fbf9f3;
+  --folder:#f3e2c2;
+  --folder-tab:#e9d0a2;
+  --script:"Great Vibes", "Segoe Script", cursive;
+  --sans:"Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  --water:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='800'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.005 0.0125' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.68 0 0 0 0 0.95 0 0 0 -2.2 1.05'/%3E%3C/filter%3E%3Crect width='800' height='800' filter='url(%23f)' opacity='0.32'/%3E%3C/svg%3E");
+  --water-soft:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='800'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.005 0.0125' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.68 0 0 0 0 0.95 0 0 0 -2.2 1.05'/%3E%3C/filter%3E%3Crect width='800' height='800' filter='url(%23f)' opacity='0.22'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);font-size:17px;color:var(--ink);line-height:1.7;overflow-x:hidden;
+  background-color:var(--paper);
+  background-image:var(--water-soft),linear-gradient(180deg,var(--paper),var(--paper-2));
+}
+a{color:inherit}
+
+/* ---------- pieces ---------- */
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.paren{font-weight:600;color:var(--blue);font-size:.95rem}
+.guide{border:1px dashed var(--pink);padding:0 .4em}
+.script{font-family:var(--script);font-weight:400;line-height:1.1}
+.grad{
+  background:linear-gradient(100deg,var(--blue-deep) 0%,var(--blue) 50%,var(--blue-mid) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.spark{width:22px;height:22px;fill:var(--blue);flex:none}
+.sel{position:relative;display:inline-block;border:1.3px solid var(--blue);padding:.02em .35em .1em}
+.sel .h{position:absolute;width:9px;height:9px;background:#fff;border:1.3px solid var(--blue)}
+.h.tl{left:-5px;top:-5px}.h.tc{left:calc(50% - 5px);top:-5px}.h.tr{right:-5px;top:-5px}
+.h.ml{left:-5px;top:calc(50% - 5px)}.h.mr{right:-5px;top:calc(50% - 5px)}
+.h.bl{left:-5px;bottom:-5px}.h.bc{left:calc(50% - 5px);bottom:-5px}.h.br{right:-5px;bottom:-5px}
+
+/* ---------- top bar ---------- */
+.topbar{position:absolute;top:0;left:0;right:0;z-index:5}
+.topbar .wrap{display:flex;align-items:center;justify-content:center;padding-top:26px;padding-bottom:10px}
+.menu{display:flex;gap:28px;list-style:none}
+.menu a{text-decoration:none;font-weight:600;font-size:.92rem;color:var(--blue-deep)}
+.menu a:hover{color:var(--blue)}
+
+/* ---------- hero ---------- */
+.hero{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:110px 24px 60px;position:relative;text-align:center}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 55% 45% at 50% 48%,rgba(255,255,255,.85),transparent 70%);
+}
+.hero-inner{position:relative;width:min(820px,100%)}
+.hero-labels{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
+.hero h1{font-family:var(--script);font-weight:400;font-size:clamp(4.2rem,15vw,10rem);line-height:1.05;white-space:nowrap}
+.hero h1 .sel{padding:.04em .3em .14em}
+.hero-foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px}
+.hero-foot .l{display:flex;align-items:center;gap:10px}
+.mini-stars{display:grid;grid-template-columns:repeat(3,11px);gap:3px}
+.mini-stars svg{width:11px;height:11px;fill:none;stroke:var(--blue-mid);stroke-width:1.4}
+.big-star{position:absolute;left:-46px;top:38%;width:44px;height:44px;fill:var(--blue);filter:drop-shadow(0 0 10px rgba(127,184,245,.95));animation:tw 3.4s ease-in-out infinite}
+.cursor{position:absolute;right:-22px;bottom:-34px;width:30px;height:30px}
+@keyframes tw{50%{transform:scale(.8) rotate(20deg)}}
+.hero-tag{margin-top:42px;font-size:1.05rem;color:var(--muted);text-wrap:balance}
+.lead,.hello p,.tl p{text-wrap:pretty}
+.hero-cta{margin-top:20px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:.95rem;background:var(--blue);color:#fff;padding:12px 22px;border-radius:999px;border:1.5px solid var(--blue);transition:background .2s}
+.btn.ghost{background:rgba(255,255,255,.7);color:var(--blue)}
+.btn:hover,.btn:focus-visible{background:var(--blue-deep);border-color:var(--blue-deep);color:#fff;outline:none}
+
+/* ---------- band ---------- */
+.band{background:linear-gradient(90deg,var(--blue-deep),var(--blue) 50%,var(--blue-deep));color:#fff;overflow:hidden;white-space:nowrap;padding:13px 0;border-block:3px solid var(--blue-soft)}
+.band-track{display:inline-flex;gap:60px;padding-left:60px;animation:slide 30s linear infinite}
+.band span{font-weight:800;letter-spacing:.16em;font-size:.95rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:96px 0}
+.head{display:flex;align-items:center;gap:14px;margin-bottom:44px}
+.head h2{font-family:var(--script);font-weight:400;font-size:clamp(3rem,6.5vw,4.6rem);line-height:1.15;padding:0 .1em}
+.head .paren{margin-left:auto}
+
+/* about */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+.hello{
+  position:relative;overflow:hidden;color:#fff;border-radius:8px;padding:42px 40px 40px;
+  background:var(--water),linear-gradient(135deg,var(--blue-deep),var(--blue) 65%,#3b7be6);
+  box-shadow:0 20px 44px -24px rgba(11,44,143,.75);
+}
+.hello .script{font-size:clamp(3.8rem,8vw,5.4rem);text-shadow:0 0 18px rgba(127,184,245,.9)}
+.hello p{margin-top:14px;font-size:1.02rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:44px}
+.fact h3{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.fact h3 .sel{font-family:var(--script);font-weight:400;font-size:2.1rem;color:var(--blue);line-height:1.2}
+.fact .k{font-size:.85rem;color:var(--muted)}
+.fact .v{font-weight:700;color:var(--blue-deep)}
+.fact p{font-size:.98rem}
+.pill{display:inline-block;margin-top:10px;font-weight:800;color:#fff;background:var(--blue);padding:4px 14px;border-radius:999px;font-size:.88rem}
+
+.photo-col{position:relative;padding-top:8px}
+.polaroid{background:#fff;padding:16px 16px 60px;box-shadow:0 24px 44px -22px rgba(22,32,61,.5);transform:rotate(3deg);max-width:340px;margin-left:auto;position:relative}
+.polaroid .ph{aspect-ratio:4/5;border:2px dashed var(--blue-soft);background:var(--water),linear-gradient(160deg,var(--blue-pale),#f7faff);display:grid;place-items:center;text-align:center;color:var(--blue)}
+.polaroid .ph .script{font-size:2.7rem}
+.polaroid .ph small{display:block;font-size:.85rem;color:var(--muted)}
+.tape{position:absolute;top:-13px;left:50%;width:116px;height:28px;transform:translateX(-50%) rotate(-4deg);background:rgba(127,184,245,.4)}
+.name-tag{position:relative;width:max-content;max-width:100%;margin:-38px 0 0 auto;transform:rotate(-2deg)}
+.name-tag .sel{font-family:var(--script);font-size:clamp(2.8rem,5.5vw,3.7rem);line-height:1.2;background-color:rgba(243,240,230,.94);padding:.02em .45em .1em}
+.name-tag .sel .t{display:inline-block;padding:0 .08em}
+.name-tag .cap{display:block;text-align:right;margin-top:10px;font-size:.85rem;font-weight:700;color:var(--blue)}
+
+/* experience */
+.notebook{position:relative;background:var(--card);border-radius:8px;padding:56px 44px 44px;box-shadow:0 22px 46px -28px rgba(22,32,61,.5)}
+.rings{position:absolute;top:-20px;left:6%;right:6%;display:flex;justify-content:space-between;pointer-events:none}
+.rings i{width:16px;height:42px;border:3px solid #8b94aa;border-radius:10px;background:linear-gradient(90deg,#c9cfdc,#f4f6fa 50%,#c9cfdc)}
+.tl{list-style:none;position:relative}
+.tl::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;border-left:1.5px dashed var(--blue-soft)}
+.tl li{position:relative;padding:0 0 34px 48px}
+.tl li:last-child{padding-bottom:0}
+.tl li>svg{position:absolute;left:0;top:4px;width:22px;height:22px;fill:var(--blue);background:var(--card)}
+.when{font-size:.85rem;font-weight:700;letter-spacing:.06em;color:var(--blue)}
+.tl h3{font-size:1.2rem;font-weight:700;color:var(--blue-deep);line-height:1.4;margin-top:2px}
+.where{font-weight:500;color:var(--muted);font-size:.98rem}
+.tl p{margin-top:6px;font-size:.98rem;max-width:68ch}
+
+/* project folder */
+.folder{position:relative;margin-top:46px}
+.tab{position:absolute;top:-42px;left:0;height:44px;width:190px;background:var(--folder-tab);border-radius:12px 12px 0 0;display:flex;align-items:center;padding-left:24px;font-weight:800;font-size:1.15rem;color:var(--blue)}
+.tab::after{content:"";position:absolute;right:-32px;bottom:0;width:44px;height:44px;background:var(--folder-tab);clip-path:polygon(0 0,20% 0,100% 100%,0 100%)}
+.folder-body{background:var(--folder);border-radius:0 12px 12px 12px;padding:44px 44px 40px;box-shadow:0 24px 46px -28px rgba(92,64,20,.5)}
+.meta{display:flex;justify-content:flex-end;gap:18px;flex-wrap:wrap;font-size:.85rem;font-weight:600;color:var(--blue)}
+.ptitle{display:flex;align-items:center;gap:14px;margin:18px 0 10px}
+.ptitle .sel{font-family:var(--script);font-weight:400;font-size:clamp(2.9rem,7vw,4.8rem);line-height:1.2}
+.role{display:inline-block;font-weight:700;color:#fff;background:var(--blue);padding:5px 16px;border-radius:999px;font-size:.92rem;margin-bottom:26px}
+.pgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+.pgrid h4{font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:24px 0 10px}
+.pgrid h4:first-child{margin-top:0}
+.idea{font-family:var(--script);font-size:2.5rem;line-height:1.25;color:var(--blue-deep)}
+.tasks{list-style:none}
+.tasks li{position:relative;padding-left:26px;margin-bottom:8px;font-size:.98rem}
+.tasks li svg{position:absolute;left:0;top:6px;width:14px;height:14px;fill:var(--blue)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:rgba(255,255,255,.78);border:1px solid rgba(24,70,214,.25);border-radius:10px;padding:14px 16px}
+.stat b{display:block;font-size:1.6rem;font-weight:800;color:var(--blue-deep);line-height:1.25}
+.stat span{display:block;font-size:.88rem;color:var(--muted);line-height:1.45}
+.note{font-size:.9rem;color:var(--muted);margin-top:16px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+.folder-2{margin-top:150px}
+.ph-box{border:2px dashed var(--blue-soft);border-radius:10px;padding:14px 18px;color:var(--muted);background:rgba(255,255,255,.55);font-size:.95rem}
+.ph-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:6px}
+.ph-pol{background:#fff;padding:8px 8px 12px;box-shadow:0 14px 26px -18px rgba(22,32,61,.55);rotate:var(--r,0deg)}
+.ph-in{aspect-ratio:4/5;border:2px dashed var(--blue-soft);background:var(--water),linear-gradient(160deg,var(--blue-pale),#f7faff);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--blue);font-weight:700;font-size:.88rem}
+.ph-in .spark{width:22px;height:22px}
+.cinfo{list-style:none;display:grid;gap:12px;margin-top:4px}.cinfo i{width:30px!important;height:30px!important}
+.cinfo li{display:flex;align-items:center;gap:12px;min-width:0}
+.cinfo i,.citem i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(24,70,214,.7)}
+.cinfo i svg,.citem i svg{width:17px;height:17px;fill:#fff}
+.cinfo li{font-size:.94rem}.cinfo a,.cinfo span{white-space:nowrap}
+.citem{position:relative;padding-left:72px!important}
+.citem i{position:absolute;left:20px;top:50%;translate:0 -50%;width:38px;height:38px;background:#fff}
+.citem i svg{fill:var(--blue)}
+.contact .wrap{position:relative}
+.c-deco{position:absolute;right:150px;top:10px;width:240px;height:200px;pointer-events:none}
+.c-stk{position:absolute;right:30px;top:20px;width:130px;height:130px;border-radius:50%;background:#fff;rotate:-10deg;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 18px 30px -14px rgba(6,20,74,.8);border:3px dashed var(--blue-soft);outline:6px solid #fff}
+.c-stk svg{width:44px;height:44px;fill:var(--blue)}
+.c-stk em{font-family:var(--script);font-style:normal;font-size:1.9rem;line-height:1;color:var(--blue-deep)}
+.c-deco .spark{position:absolute;fill:#fff;filter:drop-shadow(0 0 10px rgba(173,212,255,.9))}
+.c-deco .s1{width:40px;height:40px;left:0;top:0}
+.c-deco .s2{width:26px;height:26px;left:40px;top:140px}
+.c-deco .s3{width:18px;height:18px;right:0;top:170px}
+@media(max-width:920px){.c-deco{right:0;top:20px;width:150px;height:130px;transform:scale(.62);transform-origin:top right}}
+/* skills */
+.skills{display:grid;grid-template-columns:1.45fr 1fr;gap:48px;align-items:start}
+.bubbles{display:flex;flex-wrap:wrap;gap:14px}
+.bubble{border:1.5px solid var(--blue);border-radius:50%;padding:12px 24px;color:var(--blue-deep);font-weight:600;font-size:.98rem;background:rgba(255,255,255,.6)}
+.bubble:nth-child(3n){transform:rotate(-3deg)}
+.bubble:nth-child(4n+1){transform:rotate(2.5deg)}
+.side h3{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.side h3 .sel{font-family:var(--script);font-weight:400;font-size:2.1rem;color:var(--blue);line-height:1.2}
+.tools{display:flex;flex-wrap:wrap;gap:12px}
+.tool{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:12px;padding:10px 16px 10px 10px;box-shadow:0 10px 20px -16px rgba(22,32,61,.7);font-weight:600;font-size:.95rem}
+.tool i{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:800;font-size:.75rem}
+
+/* awards */
+.awards{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.award{position:relative;background:var(--card);border-radius:12px;border-left:4px solid var(--blue);padding:22px 22px 22px 66px;box-shadow:0 16px 32px -26px rgba(22,32,61,.7)}
+.award svg{position:absolute;left:22px;top:25px;width:26px;height:26px;fill:var(--blue)}
+.award b{display:block;font-size:1.1rem;color:var(--blue-deep);line-height:1.4}
+.award span{font-size:.95rem;color:var(--muted)}
+
+/* contact */
+.contact{color:#fff;background:var(--water-soft),linear-gradient(135deg,var(--blue-deep),var(--blue) 70%,#2c66dc)}
+.contact .head h2{color:#fff;text-shadow:0 0 18px rgba(127,184,245,.9)}
+.contact .head .paren{color:#fff}
+.contact .spark{fill:#fff}
+.lead{max-width:56ch;font-size:1.08rem;margin-bottom:30px}
+.clist{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.citem{display:block;text-decoration:none;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);border-radius:14px;padding:20px 22px;transition:background .2s;overflow-wrap:anywhere}
+.citem:hover,.citem:focus-visible{background:rgba(255,255,255,.22);outline:none}
+.citem small{display:block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#d6e6ff;font-weight:700}
+.citem b{font-size:1.02rem;font-weight:600}
+footer{background:var(--blue-deep);color:#d6e6ff;padding:22px 16px;text-align:center;font-size:.88rem}
+
+/* ---------- showcase (thành phẩm) ---------- */
+.showcase{margin-top:84px}
+.strip{display:inline-block;background:#fff;color:var(--blue-deep);font-weight:800;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;padding:7px 18px;box-shadow:0 6px 14px -8px rgba(22,32,61,.45);transform:rotate(-1.5deg);position:relative}
+.strip::before{content:"";position:absolute;left:-10px;top:50%;width:22px;height:16px;transform:translateY(-50%) rotate(-12deg);background:rgba(127,184,245,.55)}
+.sc-top{text-align:center;max-width:720px;margin:0 auto}
+.sc-top .script{font-size:clamp(3rem,7vw,4.6rem);margin-top:16px}
+.sc-top p{margin-top:10px;color:var(--muted);text-wrap:pretty}
+.sc-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:26px auto 0}
+.sc-nav a{text-decoration:none;font-weight:700;font-size:.9rem;color:var(--blue);border:1.5px solid var(--blue);border-radius:999px;padding:7px 16px;background:rgba(255,255,255,.65)}
+.sc-nav a:hover,.sc-nav a:focus-visible{background:var(--blue);color:#fff;outline:none}
+.shelf{margin-top:88px;scroll-margin-top:24px}
+.shelf-head{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;align-items:end;margin-bottom:34px}
+.shelf-head .num{grid-row:span 2;font-family:var(--script);font-size:5.2rem;line-height:.9;color:var(--blue-soft)}
+.shelf-head h3{font-family:var(--script);font-weight:400;font-size:clamp(2.6rem,5.5vw,3.6rem);line-height:1.15;color:var(--blue-deep)}
+.shelf-head p{color:var(--muted);max-width:62ch;text-wrap:pretty}
+.pol{position:relative;background:#fff;padding:10px 10px 12px;box-shadow:0 18px 34px -20px rgba(22,32,61,.55);rotate:var(--r,0deg);transition:rotate .25s,scale .25s}
+.pol:hover{rotate:0deg;scale:1.02;z-index:2}
+.pol::before{content:"";position:absolute;top:-11px;left:50%;width:84px;height:22px;transform:translateX(-50%) rotate(-3deg);background:rgba(127,184,245,.45)}
+.pol img{display:block;width:100%;height:100%;object-fit:cover;background:var(--blue-pale)}
+.pol .frame{aspect-ratio:var(--ar,4/3);overflow:hidden;background:var(--blue-pale)}
+.pol figcaption{font-size:.88rem;font-weight:600;color:var(--blue-deep);margin-top:9px;line-height:1.45}
+.pol figcaption small{display:block;font-weight:500;color:var(--muted);font-size:.82rem}
+.contain img{object-fit:contain;background:#fff}
+.night .frame,.night img{background:#071a5c}
+/* 01 sự kiện */
+.ev{display:grid;grid-template-columns:.9fr 1.3fr;gap:44px;align-items:center}
+.ev-card{background:var(--card);border-radius:12px;padding:28px 28px 24px;box-shadow:0 16px 32px -26px rgba(22,32,61,.7);border-top:4px solid var(--blue)}
+.ev-card dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:.96rem}
+.ev-card dt{font-weight:700;color:var(--blue)}
+.ev-big{margin-top:20px;display:flex;align-items:baseline;gap:12px;border-top:1px dashed var(--blue-soft);padding-top:16px}
+.ev-big b{font-size:2.3rem;font-weight:800;color:var(--blue-deep);line-height:1}
+.ev-big span{color:var(--muted);font-size:.92rem}
+.ev-photos{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+/* 02 triển lãm */
+.ex-hero{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;align-items:center}
+.zones{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:44px}
+.zone-tag{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.12em;color:#fff;background:var(--blue);padding:2px 9px;border-radius:999px;margin-bottom:4px}
+.ex-note{background:rgba(255,255,255,.72);border:1px solid rgba(24,70,214,.25);border-radius:12px;padding:22px 24px}
+.ex-note p{font-size:.96rem}
+.ex-note .ev-big{margin-top:14px}
+.ex-note .btn{margin-top:18px}
+.clouds{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.sub-label{margin-top:46px;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);font-weight:700}
+.ex-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ex-fact{background:var(--card);border-radius:12px;padding:22px 22px 24px;box-shadow:0 16px 32px -26px rgba(22,32,61,.7);border-top:4px solid var(--blue)}
+.ex-fact .k{display:block;font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.ex-fact p{font-size:.98rem}
+.ex-fact b{color:var(--blue-deep)}
+.ex-fact .big{font-size:1.6rem;line-height:1.2}
+.ex-fact .btn{margin-top:14px}
+.sub-note{color:var(--muted);margin-top:6px;max-width:72ch}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:22px;counter-reset:st}
+.step{position:relative}
+.step:not(:last-child)::after{content:"";position:absolute;top:calc(50% - 60px);right:-17px;width:12px;height:12px;border-top:2px solid var(--blue);border-right:2px solid var(--blue);transform:rotate(45deg)}
+.st{margin-top:14px}
+.st b{display:block;font-size:1.15rem;color:var(--blue-deep);line-height:1.3;margin-top:4px}
+.st p{font-size:.9rem;margin-top:4px;line-height:1.55}
+.st em{display:block;font-style:normal;font-weight:600;font-size:.88rem;color:var(--blue);margin-top:6px;line-height:1.5}
+/* 03 video */
+.vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.vt{position:relative;overflow:hidden;aspect-ratio:16/10;border:0;border-radius:12px;cursor:pointer;text-align:left;font:inherit;color:#fff;padding:14px 16px;display:flex;flex-direction:column;justify-content:flex-end;background:radial-gradient(circle at 80% 15%,rgba(127,184,245,.5),transparent 50%),linear-gradient(150deg,#0b2c8f,#06144a);box-shadow:0 14px 28px -18px rgba(11,44,143,.85);transition:transform .2s,box-shadow .2s}
+.vt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.vt::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,20,74,0) 30%,rgba(6,20,74,.88))}
+.vt::after{content:"";position:absolute;right:12px;top:12px;z-index:2;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.94) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231846d6' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/20px no-repeat}
+.vt small,.vt b{position:relative;z-index:2}
+.vt small{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#bcd6ff}
+.vt b{font-size:1rem;line-height:1.35;font-weight:700;margin-top:2px}
+.vt:hover,.vt:focus-visible{transform:translateY(-3px);box-shadow:0 20px 34px -18px rgba(11,44,143,.95);outline:none}
+.vt:focus-visible{box-shadow:0 0 0 3px var(--blue-soft)}
+.vmodal{border:0;padding:0;background:transparent;max-width:none;max-height:none;margin:auto;color:#fff}
+.vmodal::backdrop{background:rgba(6,20,74,.86)}
+.vbox{width:min(92vw,1000px)}
+.vbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.vbar b{font-size:1.05rem}
+.vclose{font:inherit;font-weight:700;font-size:.92rem;color:var(--blue-deep);background:#fff;border:0;border-radius:999px;padding:8px 18px;cursor:pointer}
+.vbox iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#000}
+@media (max-aspect-ratio:3/4){.vbox{width:min(92vw,calc(74vh * 9 / 16))}.vbox iframe{aspect-ratio:9/16}}
+/* 04 thiết kế */
+.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:26px;align-items:start}
+.wall .w6{grid-column:span 6}.wall .w2{grid-column:span 2}.wall .w3{grid-column:span 3}.wall .w4{grid-column:span 4}
+.pol .zf{position:relative;background:#fff}
+.zm{position:absolute;top:6%;height:88%;overflow:hidden;border-radius:4px;box-shadow:0 8px 16px -8px rgba(6,20,74,.55)}
+.pol .zm img{position:absolute;height:auto;max-width:none;object-fit:fill;background:none}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.photos .wide{grid-column:span 2}
+/* 06 content */
+.phases{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:ph}
+.phase{background:var(--card);border-radius:12px;padding:22px 20px;box-shadow:0 16px 32px -26px rgba(22,32,61,.7);position:relative}
+.phase .when{display:block;margin-bottom:6px}
+.phase b{display:block;font-size:1.08rem;color:var(--blue-deep);line-height:1.4}
+.phase p{font-size:.92rem;margin-top:8px;color:var(--ink)}
+.series{display:grid;grid-template-columns:1fr;gap:40px;margin-top:44px}
+.quotes{display:flex;flex-wrap:wrap;gap:12px}
+.quote{background:#fff;border:1.5px solid var(--blue);border-radius:10px;padding:10px 14px;font-weight:600;font-size:.92rem;color:var(--blue-deep)}
+.quote:nth-child(odd){transform:rotate(-1deg)}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.types span{font-size:.82rem;font-weight:700;color:var(--blue);background:var(--blue-pale);padding:4px 12px;border-radius:999px}
+@media (max-width:920px){
+  .ev,.ex-hero,.series,.ex-facts{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:26px}
+  .step{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center}
+  .step:not(:last-child)::after{display:none}
+  .st{margin-top:0}
+  .zones,.clouds,.phases{grid-template-columns:1fr 1fr}
+  .vgrid{grid-template-columns:repeat(3,1fr)}
+  .wall{grid-template-columns:repeat(2,1fr);grid-auto-flow:dense}
+  .wall .w2,.wall .w3{grid-column:span 1}.wall .w4,.wall .w6,.wall .m2{grid-column:span 2}
+  .photos{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .showcase{margin-top:64px}
+  .shelf{margin-top:64px}
+  .shelf-head{grid-template-columns:1fr}
+  .shelf-head .num{grid-row:auto;font-size:3.6rem}
+  .ev-photos{gap:16px}
+  .zones,.clouds{gap:18px}
+  .step{grid-template-columns:118px 1fr;gap:16px}
+  .vgrid{grid-template-columns:1fr 1fr;gap:12px}
+  .vt{padding:10px 12px}
+  .vt::after{width:30px;height:30px;right:8px;top:8px;background-size:17px}
+  .vt small{font-size:.7rem}
+  .vt b{font-size:.9rem}
+  .phases{grid-template-columns:1fr}
+  .wall{gap:18px}
+  .photos{gap:16px}
+  .pol{padding:7px 7px 9px}
+  .pol figcaption{font-size:.84rem}
+  .ev-card{padding:22px 20px 20px}
+}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+
+/* ---------- tablet ---------- */
+@media (max-width:920px){
+  .about,.pgrid,.skills{grid-template-columns:1fr}
+  .polaroid{margin:0 auto}
+  .name-tag{margin:-34px auto 0}
+  .name-tag .cap{text-align:center}
+  .clist{grid-template-columns:1fr}
+  .topbar{display:none}
+  .hero{padding-top:70px}
+}
+/* ---------- phone ---------- */
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  section{padding:68px 0}
+  .head{flex-wrap:wrap;gap:8px 12px;margin-bottom:32px}
+  .head .paren{margin-left:0;width:100%}
+  .hero{padding:70px 18px 48px;min-height:auto}
+  .hero h1{font-size:5.3rem}
+  .hero-tag{margin-top:46px}
+  .ptitle>svg{display:none}
+  .ptitle .sel{font-size:2.45rem}
+  .hero-labels .paren,.hero-foot .paren{font-size:.85rem}
+  .big-star{left:4px;top:-46px;width:32px;height:32px}
+  .cursor{right:2px;bottom:-40px}
+  .hello{padding:32px 22px}
+  .facts,.awards{grid-template-columns:1fr}
+  .facts{gap:28px}
+  .notebook{padding:48px 20px 30px}
+  .tl li{padding-left:40px}
+  .folder-body{padding:34px 20px 28px}
+  .tab{width:150px}
+  .folder-2{margin-top:110px}
+  .ph-grid{gap:12px}
+  .meta{justify-content:flex-start;gap:4px 14px}
+  .ptitle{flex-wrap:nowrap}
+  .idea{font-size:2.2rem}
+  .stat{padding:12px 13px}
+  .stat b{font-size:1.3rem}
+  .bubble{padding:10px 18px;font-size:.95rem}
+  .award{padding:20px 18px 20px 58px}
+  .award svg{left:18px}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  .band-track,.big-star{animation:none}
+  .js .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sp" viewBox="0 0 24 24"><path d="M12 0C12.9 7.6 16.4 11.1 24 12C16.4 12.9 12.9 16.4 12 24C11.1 16.4 7.6 12.9 0 12C7.6 11.1 11.1 7.6 12 0Z"/></symbol>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <ul class="menu">
+      <li><a href="#about">Giới thiệu</a></li>
+      <li><a href="#experience">Kinh nghiệm</a></li>
+      <li><a href="#projects">Dự án</a></li>
+      <li><a href="#skills">Kỹ năng</a></li>
+      <li><a href="#awards">Thành tích</a></li>
+      <li><a href="#contact">Liên hệ</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <svg class="big-star" aria-hidden="true"><use href="#sp"/></svg>
+    <div class="hero-labels">
+      <span class="paren">(Trần Thảo Vân)</span>
+      <span class="paren guide">(content &amp; communication)</span>
+    </div>
+    <h1><span class="sel grad" data-h>Portfolio</span></h1>
+    <div class="hero-foot">
+      <div class="l">
+        <div class="mini-stars" aria-hidden="true"><svg><use href="#sp"/></svg><svg><use href="#sp"/></svg><svg><use href="#sp"/></svg><svg><use href="#sp"/></svg><svg><use href="#sp"/></svg><svg><use href="#sp"/></svg></div>
+        <span class="paren guide">Cần Thơ</span>
+      </div>
+      <span class="paren">2026</span>
+    </div>
+    <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l15 9-6.5 1.6L16 20l-2.6 1.3-3.5-7.4L4 18z" fill="#fff" stroke="#1846d6" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    <p class="hero-tag">Nội dung, video và truyền thông mạng xã hội</p>
+    <div class="hero-cta">
+      <a class="btn" href="#projects">Xem dự án</a>
+      <a class="btn ghost" href="#contact">Liên hệ với Vân</a>
+    </div>
+  </div>
+</header>
+
+<div class="band" aria-hidden="true"><div class="band-track" data-band="ABOUT ME"></div></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <div class="rv">
+      <div class="hello">
+        <div class="script">Hello</div>
+        <p>Mình là Trần Thảo Vân, sống và làm việc tại Cần Thơ. Vân tốt nghiệp ngành Truyền thông Đa phương tiện tại Đại học FPT Cần Thơ.</p>
+        <p>Vân viết nội dung, quay dựng video và lên kế hoạch truyền thông cho mạng xã hội. Dự án gần nhất Vân phụ trách nội dung đạt hơn 132.000 lượt xem trên Facebook.</p>
+      </div>
+      <div class="facts">
+        <div class="fact">
+          <h3><svg class="spark"><use href="#sp"/></svg><span class="sel" data-h>Học vấn</span></h3>
+          <div class="k">Đại học</div>
+          <div class="v">Đại học FPT Cần Thơ</div>
+          <p>Chuyên ngành Truyền thông Đa phương tiện</p>
+          <span class="pill">GPA 3.5 / 4.0</span>
+        </div>
+        <div class="fact">
+          <h3><svg class="spark"><use href="#sp"/></svg><span class="sel" data-h>Liên hệ</span></h3>
+          <ul class="cinfo">
+            <li><i><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i><a href="tel:0854552285">0854 552 285</a></li>
+            <li><i><svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5 8-5V7zm16 2.75-7.47 4.67a1 1 0 0 1-1.06 0L4 9.75V17h16z"/></svg></i><a href="mailto:tranthaovan391@gmail.com">tranthaovan391@gmail.com</a></li>
+            <li><i><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5z"/></svg></i><span>Cần Thơ, Việt Nam</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="photo-col rv">
+      <div class="polaroid">
+        <span class="tape" aria-hidden="true"></span>
+        <div class="ph"><div><div class="script">ảnh của Vân</div><small>Chỗ đặt ảnh chân dung</small></div></div>
+      </div>
+      <div class="name-tag">
+        <span class="sel" data-h><span class="t grad">Thảo Vân</span></span>
+        <span class="cap">Content &amp; Communication</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="band-track" data-band="EXPERIENCE"></div></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="head rv">
+      <svg class="spark"><use href="#sp"/></svg>
+      <h2 class="grad">Kinh nghiệm</h2>
+      <span class="paren">(experience)</span>
+    </div>
+    <div class="notebook rv">
+      <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <ol class="tl">
+        <li><svg><use href="#sp"/></svg>
+          <div class="when">12/2026 – HIỆN TẠI</div>
+          <h3>Nhà sáng tạo nội dung tự do</h3>
+          <div class="where">Freelance Content Creator</div>
+        </li>
+        <li><svg><use href="#sp"/></svg>
+          <div class="when">05/2026 – 08/2026</div>
+          <h3>Trưởng nhóm Nội dung và Truyền thông</h3>
+          <div class="where">Chiến dịch tốt nghiệp Vùng Xám Có Sao</div>
+        </li>
+        <li><svg><use href="#sp"/></svg>
+          <div class="when">02/2026 – 04/2026</div>
+          <h3>Cộng tác viên Marketing và Truyền thông</h3>
+          <div class="where">Cần Thơ Eco Resort</div>
+        </li>
+        <li><svg><use href="#sp"/></svg>
+          <div class="when">08/2023 – 10/2025</div>
+          <h3>Cộng tác viên Tổ chức sự kiện</h3>
+          <div class="where">Đại học FPT Cần Thơ</div>
+        </li>
+        <li><svg><use href="#sp"/></svg>
+          <div class="when">05/2025 – 08/2025</div>
+          <h3>Thực tập sinh Tổ chức sự kiện và Truyền thông</h3>
+          <div class="where">KONG Media &amp; Event</div>
+        </li>
+        <li><svg><use href="#sp"/></svg>
+          <div class="when">04/2023 – 07/2023</div>
+          <h3>Nhân viên phục vụ</h3>
+          <div class="where">Coffee Time</div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="band-track" data-band="PROJECTS"></div></div>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="head rv">
+      <svg class="spark"><use href="#sp"/></svg>
+      <h2 class="grad">Dự án tiêu biểu</h2>
+      <span class="paren">(selected work)</span>
+    </div>
+    <article class="folder rv">
+      <div class="tab">01.</div>
+      <div class="folder-body">
+        <div class="meta"><span>Trần Thảo Vân</span><span>20/04 – 03/08/2026</span><span>Dự án tốt nghiệp</span></div>
+        <div class="ptitle">
+          <svg class="spark"><use href="#sp"/></svg>
+          <h3 class="sel grad" data-h>Vùng Xám Có Sao</h3>
+        </div>
+        <span class="role">Content &amp; Communication Lead</span>
+        <div class="pgrid">
+          <div>
+            <h4>Giới thiệu</h4>
+            <p>Dự án truyền thông kết hợp triển lãm tương tác trực tuyến. Chủ đề là áp lực so sánh bản thân trên mạng xã hội ở sinh viên Đại học FPT Cần Thơ.</p>
+            <h4>Ý tưởng lớn</h4>
+            <div class="idea">Mỗi vì sao, mỗi giá trị</div>
+            <h4>Vai trò và công việc</h4>
+            <ul class="tasks">
+              <li><svg><use href="#sp"/></svg>Xây dựng chiến lược và kế hoạch truyền thông cho dự án.</li>
+              <li><svg><use href="#sp"/></svg>Phát triển thông điệp và hướng nội dung của chiến dịch.</li>
+              <li><svg><use href="#sp"/></svg>Lên kế hoạch và đăng nội dung trên Facebook, TikTok.</li>
+              <li><svg><use href="#sp"/></svg>Điều phối truyền thông trước, trong và sau sự kiện.</li>
+              <li><svg><use href="#sp"/></svg>Theo dõi tiến độ, đánh giá hiệu quả từng hoạt động.</li>
+              <li><svg><use href="#sp"/></svg>Trực tiếp quay, dựng video, viết nội dung và thiết kế.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Kết quả</h4>
+            <div class="stats">
+              <div class="stat"><b>132.185</b><span>lượt xem trên Facebook</span></div>
+              <div class="stat"><b>15.193</b><span>lượt tương tác trên Facebook</span></div>
+              <div class="stat"><b>14.700</b><span>lượt xem trên TikTok</span></div>
+              <div class="stat"><b>114</b><span>bài đăng và video trên hai kênh</span></div>
+              <div class="stat"><b>1.376</b><span>lượt tham gia triển lãm trực tuyến</span></div>
+              <div class="stat"><b>96,8%</b><span>người xem hài lòng với triển lãm</span></div>
+            </div>
+            <p class="note">Gian hàng trải nghiệm tại trường có 213 người tham gia. Mọi chỉ số đều vượt mục tiêu đề ra.</p>
+            <div class="links">
+              <a class="btn" href="https://www.facebook.com/profile.php?id=61590527161566" target="_blank" rel="noopener">Xem Page Facebook</a>
+              <a class="btn ghost" href="#thanh-pham">Xem thành phẩm</a>
+              <a class="btn ghost" href="https://drive.google.com/drive/folders/1meRASxmSnh4RWD0wCVwr6YD_iaxt80SN" target="_blank" rel="noopener">Xem sản phẩm trên Drive</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- THÀNH PHẨM DỰ ÁN 01 -->
+    <div class="showcase" id="thanh-pham">
+      <div class="sc-top rv">
+        <span class="strip">Thành phẩm dự án 01</span>
+        <div class="script grad">Vùng Xám Có Sao</div>
+        <p>Sản phẩm thật của chiến dịch, lấy từ Drive dự án, Page Facebook và production book. Mỗi nhóm bên dưới là một phần việc Vân và nhóm đã làm.</p>
+        <nav class="sc-nav" aria-label="Nhóm thành phẩm">
+          <a href="#tp-su-kien">Sự kiện</a><a href="#tp-trien-lam">Triển lãm</a><a href="#tp-video">Video</a><a href="#tp-thiet-ke">Thiết kế</a><a href="#tp-social">Social post</a>
+        </nav>
+      </div>
+
+      <!-- 01 SỰ KIỆN -->
+      <div class="shelf" id="tp-su-kien">
+        <div class="shelf-head rv">
+          <span class="num">01</span>
+          <h3>Sự kiện tại trường</h3>
+          <p>Booth trải nghiệm là hoạt động mở màn, đưa sinh viên đến với triển lãm trực tuyến.</p>
+        </div>
+        <div class="ev">
+          <div class="ev-card rv">
+            <dl>
+              <dt>Thời gian</dt><dd>Từ 8h đến 17h, thứ Hai, 20/07/2026</dd>
+              <dt>Địa điểm</dt><dd>Sảnh Alpha, trước thư viện Đại học FPT Cần Thơ</dd>
+              <dt>Hoạt động</dt><dd>Đăng ký, chơi mini game, xem triển lãm trên điện thoại, thử kính VR và nhận quà.</dd>
+            </dl>
+            <div class="ev-big"><b>213</b><span>người tham gia booth</span></div>
+          </div>
+          <div class="ev-photos">
+            <figure class="pol rv" style="--r:-3deg"><div class="frame"><img src="anh-du-an/booth-1.jpg" alt="Sinh viên quét mã QR tại booth" loading="lazy"></div><figcaption>Quét mã vào triển lãm<small>Booth ngày 20/07/2026</small></figcaption></figure>
+            <figure class="pol rv" style="--r:2.5deg"><div class="frame"><img src="anh-du-an/booth-2.jpg" alt="Sinh viên trải nghiệm tại booth" loading="lazy"></div><figcaption>Sinh viên trải nghiệm tại booth<small>Sảnh Alpha</small></figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02 TRIỂN LÃM -->
+      <div class="shelf" id="tp-trien-lam">
+        <div class="shelf-head rv">
+          <span class="num">02</span>
+          <h3>Triển lãm tương tác trực tuyến</h3>
+          <p>Sản phẩm chính của dự án, một triển lãm trên web mà người xem tự đi qua từng khu.</p>
+        </div>
+        <div class="ex-facts">
+          <div class="ex-fact rv"><span class="k">Là gì</span><p>Một trang web dạng phòng triển lãm 3D. Người xem mở bằng điện thoại hoặc máy tính, không cần đến tận nơi.</p></div>
+          <div class="ex-fact rv"><span class="k">Để làm gì</span><p>Giúp sinh viên nhận ra áp lực so sánh trên mạng xã hội, rồi nhìn lại giá trị của chính mình.</p></div>
+          <div class="ex-fact rv"><span class="k">Kết quả</span><p><b class="big">1.376</b> lượt tham gia triển lãm, <b>96,8%</b> người xem hài lòng.</p><button class="btn" type="button" data-v="1klXB560A-4SZ9Ly4Mwc87Qy7Cf_mxDt8" data-t="Triển lãm trực tuyến">Xem video triển lãm</button></div>
+        </div>
+        <p class="sub-label rv">Hành trình 5 bước của người xem</p>
+        <ol class="steps">
+          <li class="step rv"><figure class="pol night" style="--r:-1.5deg;--ar:3/4"><div class="frame"><img src="anh-du-an/zone-1-luot.jpg" alt="Khu Lướt" loading="lazy"></div></figure><div class="st"><span class="zone-tag">BƯỚC 1</span><b>Lướt</b><p>Lướt một bảng tin giả lập, đầy thành tích và lối sống đẹp của người khác.</p><em>Nhận ra cảm giác so sánh bắt đầu từ đâu.</em></div></li>
+          <li class="step rv"><figure class="pol night" style="--r:1.5deg;--ar:3/4"><div class="frame"><img src="anh-du-an/zone-2-cham.jpg" alt="Khu Chạm" loading="lazy"></div></figure><div class="st"><span class="zone-tag">BƯỚC 2</span><b>Chạm</b><p>Đi qua phòng giấy khen, huy chương và chín chiếc đồng hồ chạy giờ khác nhau.</p><em>Thành công nào cũng có quá trình, mỗi người một nhịp.</em></div></li>
+          <li class="step rv"><figure class="pol night" style="--r:-1deg;--ar:3/4"><div class="frame"><img src="anh-du-an/zone-3-thau.jpg" alt="Khu Thấu" loading="lazy"></div></figure><div class="st"><span class="zone-tag">BƯỚC 3</span><b>Thấu</b><p>Đi qua những đám mây, mỗi mây là một câu chuyện thật về lo âu, tự ti, kiệt sức.</p><em>Hiểu so sánh ảnh hưởng đến cảm xúc thế nào.</em></div></li>
+          <li class="step rv"><figure class="pol night" style="--r:1deg;--ar:3/4"><div class="frame"><img src="anh-du-an/zone-4-cam.jpg" alt="Khu Cảm" loading="lazy"></div></figure><div class="st"><span class="zone-tag">BƯỚC 4</span><b>Cảm</b><p>Viết một lời nhắn, lời nhắn hóa thành ngôi sao cho người khác cùng đọc.</p><em>Thấy mình không một mình.</em></div></li>
+          <li class="step rv"><figure class="pol night" style="--r:-1.5deg;--ar:3/4"><div class="frame"><img src="anh-du-an/zone-5-thi.jpg" alt="Khu Thị" loading="lazy"></div></figure><div class="st"><span class="zone-tag">BƯỚC 5</span><b>Thị</b><p>Trả lời một câu hỏi và nhận thẻ hành trình mang tên mình.</p><em>Nhìn lại giá trị của bản thân.</em></div></li>
+        </ol>
+        <p class="sub-label rv">Câu chuyện thật trong bước Thấu</p>
+        <p class="sub-note rv">Mỗi đám mây mang tên một trạng thái cảm xúc, đi kèm câu chuyện của một người thật.</p>
+        <div class="clouds">
+          <figure class="pol contain rv" style="--r:-2deg;--ar:3/4"><div class="frame"><img src="https://drive.google.com/thumbnail?id=1XJVEY-6E6K3QXc-pVrZ9PSblUIqztVoz&amp;sz=w800" alt="Thẻ Mây chậm lại" loading="lazy"></div><figcaption>Mây chậm lại</figcaption></figure>
+          <figure class="pol contain rv" style="--r:1.5deg;--ar:3/4"><div class="frame"><img src="https://drive.google.com/thumbnail?id=1cKCNWU9Bx1nUMSadoXSK4N1yKUFbBldy&amp;sz=w800" alt="Thẻ Mây cạn kiệt" loading="lazy"></div><figcaption>Mây cạn kiệt</figcaption></figure>
+          <figure class="pol contain rv" style="--r:-1deg;--ar:3/4"><div class="frame"><img src="https://drive.google.com/thumbnail?id=14GdhDJPKzqin0nywzpVUmA47l7_ut_3q&amp;sz=w800" alt="Thẻ Mây hoài nghi" loading="lazy"></div><figcaption>Mây hoài nghi</figcaption></figure>
+          <figure class="pol contain rv" style="--r:2deg;--ar:3/4"><div class="frame"><img src="https://drive.google.com/thumbnail?id=1BTws1OhSl4tjYl7OfUhqML4SKlYea64M&amp;sz=w800" alt="Thẻ Mây im lặng" loading="lazy"></div><figcaption>Mây im lặng</figcaption></figure>
+        </div>
+      </div>
+
+      <!-- 03 VIDEO -->
+      <div class="shelf" id="tp-video">
+        <div class="shelf-head rv">
+          <span class="num">03</span>
+          <h3>Video</h3>
+          <p>Vân tham gia quay và dựng video cho Facebook, TikTok. Bấm vào một video để xem ngay trên trang.</p>
+        </div>
+        <div class="vgrid rv">
+          <button class="vt" type="button" data-v="150oPt2u9vkiOEU-5nmuOuPCmIoCiY-S6"><small>Video dự án</small><b>Vùng Xám Có Sao</b></button>
+          <button class="vt" type="button" data-v="1EZpLSTMSt57udkchyLbuXTxcSZ1kLhOd"><small>03/06 · Khởi động</small><b>Coming soon</b></button>
+          <button class="vt" type="button" data-v="1Lvmy_MH2tk9OcA3Aqo9dnOkyunPH_DJ-"><img src="https://drive.google.com/thumbnail?id=1Lvmy_MH2tk9OcA3Aqo9dnOkyunPH_DJ-&amp;sz=w600" alt="" loading="lazy"><small>06/06</small><b>Bạn lướt mạng bao lâu?</b></button>
+          <button class="vt" type="button" data-v="1fAHJ7S2Ad4KXBPmn9q04DWhFLtlfdMCp"><small>07/06 · Kiến thức</small><b>Social comparison là gì?</b></button>
+          <button class="vt" type="button" data-v="1PmSyC0xbwfxYwzB0bnTEN9HS9cZD7saX"><small>08/06</small><b>Phỏng vấn tại campus, phần 1</b></button>
+          <button class="vt" type="button" data-v="1dNNrkm38ZjrUY1ttlbjOcjQVFHZSUmaW"><img src="https://drive.google.com/thumbnail?id=1dNNrkm38ZjrUY1ttlbjOcjQVFHZSUmaW&amp;sz=w600" alt="" loading="lazy"><small>09/06</small><b>Phỏng vấn tại campus, phần 2</b></button>
+          <button class="vt" type="button" data-v="1kvnQcfPl7OYE9nZ7jE7skATNHUSuML5U"><small>22/06 · Hậu quả #2</small><b>Lo âu về tương lai</b></button>
+          <button class="vt" type="button" data-v="1CwUgaMn7q7coJUlujij5GCK9TbN2Rqt2"><small>24/06 · Hậu quả #3</small><b>Hội chứng kẻ mạo danh</b></button>
+          <button class="vt" type="button" data-v="1WUraYiUbqhk4pCHFYmUdUGy2MDTsnTT9"><small>26/06 · Hậu quả #4</small><b>Kiệt sức cảm xúc</b></button>
+          <button class="vt" type="button" data-v="1DFAUr1d03dJDoLSxWrjjTqsqWCOBW9XF"><small>28/06 · Hậu quả #5</small><b>Cô đơn và tự cô lập</b></button>
+          <button class="vt" type="button" data-v="1oisLIKLsJQgKIjiA_4xSqitT1kO0dHxX"><small>12/07</small><b>Giới thiệu triển lãm</b></button>
+          <button class="vt" type="button" data-v="1klXB560A-4SZ9Ly4Mwc87Qy7Cf_mxDt8"><small>Sự kiện</small><b>Triển lãm trực tuyến</b></button>
+        </div>
+      </div>
+
+      <!-- 04 THIẾT KẾ -->
+      <div class="shelf" id="tp-thiet-ke">
+        <div class="shelf-head rv">
+          <span class="num">04</span>
+          <h3>Thiết kế ấn phẩm</h3>
+          <p>Logo chữ, sticker, thẻ và đồ in của chiến dịch, phần lớn phát tại booth.</p>
+        </div>
+        <div class="wall">
+          <figure class="pol rv w2" style="--r:-1.5deg;--ar:1/1"><div class="frame"><img src="https://drive.google.com/thumbnail?id=1cBEh7UwNKPAT8RFx3eP-zMLJFYrOCWxq&amp;sz=w800" alt="Logo chữ Vùng Xám Có Sao" loading="lazy"></div><figcaption>Logo chữ</figcaption></figure>
+          <figure class="pol rv w2" style="--r:1.5deg;--ar:1/1"><div class="frame zf"><div class="zm" style="width:79.2%;left:10.4%"><img src="https://drive.google.com/thumbnail?id=1B_Q3XTj1ZlQYCBe4ywdMRDX44ignYK-d&amp;sz=w1600" style="width:800%;left:-77%;top:-12.5%" alt="Một sticker ngôi sao" loading="lazy"></div></div><figcaption>Sticker<small>Bộ sticker in phát tại booth</small></figcaption></figure>
+          <figure class="pol rv w2" style="--r:-1deg;--ar:1/1"><div class="frame zf"><div class="zm" style="width:57.2%;left:21.4%"><img src="https://drive.google.com/thumbnail?id=11JRnIvaqSxqkG4gI5qoa5F3O2jG5iFn8&amp;sz=w1600" style="width:540.5%;left:-47.6%;top:-126.3%" alt="Thẻ đeo ban tổ chức của Thảo Vân" loading="lazy"></div></div><figcaption>Thẻ đeo<small>Thẻ ban tổ chức</small></figcaption></figure>
+          <figure class="pol contain rv w2" style="--r:1deg;--ar:1/1"><div class="frame"><img src="https://drive.google.com/thumbnail?id=1q5zQhdX9LA7PlI6rBlRVOwt_AAjMovEf&amp;sz=w800" alt="Hình in mặt trước áo" loading="lazy"></div><figcaption>Áo đồng phục, mặt trước</figcaption></figure>
+          <figure class="pol rv w2" style="--r:-1.5deg;--ar:1/1"><div class="frame"><img src="https://drive.google.com/thumbnail?id=14yFnZResGj2e-dNqeCM_xkcE7gM5iYZ-&amp;sz=w800" alt="Hình in mặt sau áo" loading="lazy"></div><figcaption>Áo đồng phục, mặt sau</figcaption></figure>
+          <figure class="pol rv w2" style="--r:2deg;--ar:1/1"><div class="frame zf"><div class="zm" style="width:62.5%;left:18.75%"><img src="https://drive.google.com/thumbnail?id=1jsTxJWhDv47XHsKyFtBQn6ixtrWiP-g1&amp;sz=w1600" style="width:598.8%;left:-30.6%;top:-5.5%" alt="Thẻ nhạc làm quà" loading="lazy"></div></div><figcaption>Thẻ nhạc<small>Quà tặng người tham gia</small></figcaption></figure>
+          <figure class="pol rv w6" style="--r:.8deg;--ar:4.6/1"><div class="frame"><img src="https://drive.google.com/thumbnail?id=1ZqWDwAOt1KB_NSgLsHY4AFTl_oiq1u9j&amp;sz=w800" alt="Dây đeo thẻ" loading="lazy"></div><figcaption>Dây đeo thẻ</figcaption></figure>
+        </div>
+      </div>
+
+      <!-- 05 SOCIAL POST -->
+      <div class="shelf" id="tp-social">
+        <div class="shelf-head rv">
+          <span class="num">05</span>
+          <h3>Social post</h3>
+          <p>Thiết kế cho Page Facebook và kênh TikTok: ảnh đại diện, ảnh bìa và bài đăng.</p>
+        </div>
+        <div class="wall">
+          <figure class="pol rv w2" style="--r:-2deg;--ar:1/1"><div class="frame"><img src="anh-du-an/post-1.jpg" alt="Bài đăng: Mỗi người đều có một hành trình riêng" loading="lazy"></div><figcaption>Bài đăng truyền cảm hứng</figcaption></figure>
+          <figure class="pol rv w2" style="--r:1.5deg;--ar:1/1"><div class="frame"><img src="anh-du-an/post-2.jpg" alt="Bài đăng: Ý nghĩa về cái tên" loading="lazy"></div><figcaption>Bài đăng Ý nghĩa về cái tên</figcaption></figure>
+          <figure class="pol rv w2" style="--r:-1deg;--ar:1/1"><div class="frame"><img src="https://drive.google.com/thumbnail?id=1md2JvfW_tisdhKcF1XgtBn6soEnlMDW8&amp;sz=w800" alt="Ảnh đại diện Page" loading="lazy"></div><figcaption>Ảnh đại diện Page</figcaption></figure>
+          <figure class="pol rv w6" style="--r:.6deg;--ar:3.6/1"><div class="frame"><img src="https://drive.google.com/thumbnail?id=1sO8SlkkAhe1J7auHVBFJBZ-5ks7HWdYs&amp;sz=w800" alt="Ảnh bìa Facebook" loading="lazy"></div><figcaption>Ảnh bìa Facebook</figcaption></figure>
+          <figure class="pol contain rv w3" style="--r:-1.5deg;--ar:1/1"><div class="frame"><img src="anh-du-an/page-facebook.jpg" alt="Giao diện Page Facebook Vùng Xám Có Sao" loading="lazy"></div><figcaption>Page Facebook<small>526 người theo dõi khi kết thúc chiến dịch</small></figcaption></figure>
+          <figure class="pol contain rv w3 m2" style="--r:1.5deg;--ar:1/1"><div class="frame"><img src="anh-du-an/kenh-tiktok.jpg" alt="Giao diện kênh TikTok Vùng Xám Có Sao" loading="lazy"></div><figcaption>Kênh TikTok<small>205 người theo dõi khi kết thúc chiến dịch</small></figcaption></figure>
+        </div>
+      </div>
+      </div>
+    </div>
+    <!-- DỰ ÁN 02 -->
+    <article class="folder folder-2 rv" id="du-an-2">
+      <div class="tab">02.</div>
+      <div class="folder-body">
+        <div class="meta"><span>Trần Thảo Vân</span><span>02/2026 – 04/2026</span><span>Cần Thơ</span></div>
+        <div class="ptitle">
+          <svg class="spark"><use href="#sp"/></svg>
+          <h3 class="sel grad" data-h>Cần Thơ Eco Resort</h3>
+        </div>
+        <span class="role">Cộng tác viên Marketing và Truyền thông</span>
+        <div class="pgrid">
+          <div>
+            <h4>Giới thiệu</h4>
+            <p class="ph-box">Phần giới thiệu công việc tại Cần Thơ Eco Resort đang được cập nhật.</p>
+            <h4>Vai trò và công việc</h4>
+            <p class="ph-box">Danh sách việc Vân phụ trách sẽ có trong bản cập nhật tới.</p>
+          </div>
+          <div>
+            <h4>Thành phẩm</h4>
+            <div class="ph-grid">
+              <div class="ph-pol" style="--r:-2deg"><div class="ph-in"><svg class="spark"><use href="#sp"/></svg><span>Sắp có</span></div></div>
+              <div class="ph-pol" style="--r:1.5deg"><div class="ph-in"><svg class="spark"><use href="#sp"/></svg><span>Sắp có</span></div></div>
+              <div class="ph-pol" style="--r:-1deg"><div class="ph-in"><svg class="spark"><use href="#sp"/></svg><span>Sắp có</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <!-- DỰ ÁN 03 -->
+    <article class="folder folder-2 rv" id="du-an-3">
+      <div class="tab">03.</div>
+      <div class="folder-body">
+        <div class="meta"><span>Trần Thảo Vân</span><span>08/2023 – 10/2025</span><span>Đại học FPT Cần Thơ</span></div>
+        <div class="ptitle">
+          <svg class="spark"><use href="#sp"/></svg>
+          <h3 class="sel grad" data-h>Truyền thông và vận hành sự kiện</h3>
+        </div>
+        <span class="role">Cộng tác viên Tổ chức sự kiện</span>
+        <div class="pgrid">
+          <div>
+            <h4>Giới thiệu</h4>
+            <p>Vân tham gia hỗ trợ truyền thông và tổ chức các chương trình, sự kiện tại Đại học FPT Cần Thơ.</p>
+            <h4>Vai trò và công việc</h4>
+            <ul class="tasks">
+              <li><svg><use href="#sp"/></svg>Đón tiếp, check-in và hướng dẫn người tham dự.</li>
+              <li><svg><use href="#sp"/></svg>Phối hợp với đội ngũ tổ chức khi chuẩn bị và vận hành sự kiện.</li>
+              <li><svg><use href="#sp"/></svg>Hỗ trợ triển khai hoạt động truyền thông và tương tác tại sự kiện.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Thành phẩm</h4>
+            <div class="ph-grid">
+              <div class="ph-pol" style="--r:1.5deg"><div class="ph-in"><svg class="spark"><use href="#sp"/></svg><span>Sắp có</span></div></div>
+              <div class="ph-pol" style="--r:-2deg"><div class="ph-in"><svg class="spark"><use href="#sp"/></svg><span>Sắp có</span></div></div>
+              <div class="ph-pol" style="--r:1deg"><div class="ph-in"><svg class="spark"><use href="#sp"/></svg><span>Sắp có</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="band-track" data-band="SKILLS"></div></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="head rv">
+      <svg class="spark"><use href="#sp"/></svg>
+      <h2 class="grad">Kỹ năng</h2>
+      <span class="paren">(area of expertise)</span>
+    </div>
+    <div class="skills">
+      <div class="bubbles rv">
+        <span class="bubble">Sáng tạo nội dung và viết quảng cáo</span>
+        <span class="bubble">Lên kế hoạch nội dung</span>
+        <span class="bubble">Quản lý mạng xã hội</span>
+        <span class="bubble">Lập kế hoạch truyền thông</span>
+        <span class="bubble">Thiết kế đồ họa</span>
+        <span class="bubble">Chụp ảnh và quay phim</span>
+        <span class="bubble">Dựng video</span>
+        <span class="bubble">Truyền thông và điều phối sự kiện</span>
+      </div>
+      <div class="side rv">
+        <h3><svg class="spark"><use href="#sp"/></svg><span class="sel" data-h>Công cụ</span></h3>
+        <div class="tools">
+          <div class="tool"><i style="background:#111">Cc</i>CapCut</div>
+          <div class="tool"><i style="background:#0b8fb0">Ca</i>Canva</div>
+          <div class="tool"><i style="background:#1b5fae">Lr</i>Lightroom</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="band-track" data-band="ACHIEVEMENTS"></div></div>
+
+<!-- AWARDS -->
+<section id="awards">
+  <div class="wrap">
+    <div class="head rv">
+      <svg class="spark"><use href="#sp"/></svg>
+      <h2 class="grad">Thành tích</h2>
+      <span class="paren">(achievements)</span>
+    </div>
+    <ul class="awards">
+      <li class="award rv"><svg><use href="#sp"/></svg><b>Top 10</b><span>Cuộc thi Cóc Decor 2024</span></li>
+      <li class="award rv"><svg><use href="#sp"/></svg><b>Dự án tiềm năng</b><span>Cuộc thi Youth Beatz 2024</span></li>
+      <li class="award rv"><svg><use href="#sp"/></svg><b>Sinh viên giỏi</b><span>Học kỳ SU24, FA24 và SP25</span></li>
+      <li class="award rv"><svg><use href="#sp"/></svg><b>Sinh viên xuất sắc</b><span>Học kỳ FA25 và SP26</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="c-deco" aria-hidden="true"><span class="c-stk"><svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5 8-5V7zm16 2.75-7.47 4.67a1 1 0 0 1-1.06 0L4 9.75V17h16z"/></svg><em>say hi</em></span><svg class="spark s1"><use href="#sp"/></svg><svg class="spark s2"><use href="#sp"/></svg><svg class="spark s3"><use href="#sp"/></svg></div>
+    <div class="head rv">
+      <svg class="spark"><use href="#sp"/></svg>
+      <h2>Liên hệ</h2>
+      <span class="paren">(contact)</span>
+    </div>
+    <p class="lead rv">Bạn cần người làm nội dung, video hoặc truyền thông mạng xã hội, cứ gửi email hoặc gọi cho Vân.</p>
+    <div class="clist rv">
+      <a class="citem" href="mailto:tranthaovan391@gmail.com"><i><svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2v.4l8 5 8-5V7zm16 2.75-7.47 4.67a1 1 0 0 1-1.06 0L4 9.75V17h16z"/></svg></i><small>Email</small><b>tranthaovan391@gmail.com</b></a>
+      <a class="citem" href="tel:0854552285"><i><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i><small>Điện thoại</small><b>0854 552 285</b></a>
+      <a class="citem" href="https://www.facebook.com/thao.vaan.95522/" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10.5 3.6 10.5 6v2H8v3h2.5v11H14V11h2.6l.4-3z"/></svg></i><small>Facebook</small><b>thao.vaan.95522</b></a>
+    </div>
+  </div>
+</section>
+<dialog class="vmodal" id="vmodal" aria-label="Xem video"><div class="vbox"><div class="vbar"><b id="vtitle">Video</b><button class="vclose" type="button">Đóng</button></div><iframe id="vframe" title="Video" allow="autoplay; fullscreen" allowfullscreen></iframe></div></dialog>
+<footer>© 2026 Trần Thảo Vân · Cần Thơ</footer>
+
+<script>
+document.querySelectorAll('[data-h]').forEach(function(el){
+  ['tl','tc','tr','ml','mr','bl','bc','br'].forEach(function(p){var i=document.createElement('i');i.className='h '+p;i.setAttribute('aria-hidden','true');el.appendChild(i);});
+});
+document.querySelectorAll('[data-band]').forEach(function(t){var w=t.getAttribute('data-band'),s='';for(var i=0;i<16;i++)s+='<span>'+w+'</span>';t.innerHTML=s;});
+(function(){
+  var dlg=document.getElementById('vmodal'),fr=document.getElementById('vframe'),tt=document.getElementById('vtitle');
+  function shut(){dlg.close();}
+  dlg.addEventListener('close',function(){fr.src='about:blank';});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)shut();});
+  dlg.querySelector('.vclose').addEventListener('click',shut);
+  document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){
+    var t=b.getAttribute('data-t')||(b.querySelector('b')||b).textContent;tt.textContent=t;
+    fr.src='https://drive.google.com/file/d/'+b.getAttribute('data-v')+'/preview';
+    if(dlg.showModal)dlg.showModal();else window.open(fr.src,'_blank');
+  });});
+})();
+(function(){
+  var m=location.search.match(/vh=(\d+)/);
+  if(m&&innerWidth>640){document.querySelector('.hero').style.minHeight=m[1]+'px';}
+  if(location.search.indexOf('static')>-1){
+    document.fonts.ready.then(function(){setTimeout(function(){
+      var h=document.documentElement.scrollHeight;document.title='H='+h;
+      if(window.parent!==window)window.parent.postMessage(h,'*');
+    },300);});
+    return;
+  }
+  if(!('IntersectionObserver' in window))return;
+  document.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.05});
+  document.querySelectorAll('.rv').forEach(function(e){io.observe(e);});
+})();
+</script>
+</body>
+</html>
